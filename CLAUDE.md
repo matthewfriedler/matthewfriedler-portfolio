@@ -1,6 +1,6 @@
 # CLAUDE.md — matthewfriedler-portfolio
 
-Personal portfolio for Matthew Friedler (Training Specialist at Contentsquare, SF).
+Personal portfolio for Matthew Friedler (Solutions Expert at Contentsquare, SF).
 Clean, credible, legible, with some life to it. These decisions are settled —
 don't re-litigate them.
 
