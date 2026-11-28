@@ -512,9 +512,14 @@ main { flex: 1; }
   gap: var(--space-7);
   align-items: start;
 }
+/* Stacked (mobile): centre the photo. The frame (::before) sticks out
+   --space-4 to the right, so shift left by half that to centre the pair. */
 .about__photo-wrap {
   position: relative;
+  width: 100%;
   max-width: 16rem;
+  margin-inline: auto;
+  left: calc(-1 * var(--space-2));
 }
 .about__photo-wrap::before {
   content: "";
@@ -540,7 +545,7 @@ main { flex: 1; }
     grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
     gap: var(--space-8);
   }
-  .about__photo-wrap { max-width: none; }
+  .about__photo-wrap { max-width: none; margin-inline: 0; left: 0; }
 }
 @media (min-width: 64em) {
   .about { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); }
