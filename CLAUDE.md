@@ -108,3 +108,5 @@ It is excluded from deploys by `.vercelignore`.
 - Env var `RESEND_API_KEY` set in Vercel → Project → Settings → Environment
   Variables. Never commit it; `.env` is gitignored, `.env.example` is the template.
 - Nothing is "done" until it's pushed and a live URL is verified (200 + renders).
+
+## Connectors: Vercel
