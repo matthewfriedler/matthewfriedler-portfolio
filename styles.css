@@ -934,10 +934,7 @@ main { flex: 1; }
 .story__body h2 + h3 { margin-top: var(--space-4); }
 .story__body p { margin-top: var(--space-1); }
 
-/* ---------- Work page, current markup ----------
-   Carried over from the pre-redesign stylesheet and recoloured. Scoped to
-   .stories so it overrides the .story rules above. Session 2 rebuilds
-   work.html with those rules and deletes this block. */
+/* ---------- Work page extras ---------- */
 .jump ol {
   display: grid;
   margin-top: var(--space-6);
@@ -951,70 +948,7 @@ main { flex: 1; }
   text-decoration-color: var(--green-bright);
 }
 .jump a:hover { color: var(--on-dark-muted); }
-
-.stories .story {
-  display: grid;
-  grid-template-columns: none;
-  gap: var(--space-6);
-  padding-block: var(--space-8);
-  border-top: 1px solid var(--line);
-}
-.stories .story:first-child { padding-top: 0; border-top: 0; }
-/* Land /work#id links near the story label, not above its top padding */
-.stories .story + .story { scroll-margin-top: calc(-1 * var(--space-7)); }
-.stories .story:last-child { padding-bottom: 0; }
-@media (min-width: 64em) {
-  .stories .story {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: var(--space-8);
-    align-items: start;
-  }
-}
-.story__head { display: grid; gap: var(--space-3); }
-.story__head h2 { font-size: var(--text-xl); }
-
-.stories .story__result {
-  margin-top: var(--space-3);
-  padding: var(--space-5);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--green);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
-  font-size: var(--text-base);
-  letter-spacing: normal;
-  line-height: 1.5;
-  color: var(--ink);
-}
-.story__figure {
-  display: block;
-  font-family: var(--font-heading);
-  font-size: var(--text-2xl);
-  font-weight: 600;
-  line-height: 1.15;
-  color: var(--green);
-}
-.story__figure-label {
-  display: block;
-  margin-top: var(--space-2);
-  color: var(--muted);
-}
-
-.story__parts { display: grid; gap: var(--space-5); }
-.story__parts dt {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.story__parts dd { margin: var(--space-1) 0 0; max-width: var(--measure); }
-.story__lesson {
-  padding-left: var(--space-4);
-  border-left: 3px solid var(--green);
-}
-.story__lesson dd {
-  font-family: var(--font-heading);
-  font-size: var(--text-lg);
-  line-height: 1.45;
-}
+.story:first-child { padding-top: 0; border-top: 0; }
+.story:last-child { padding-bottom: 0; }
+/* Land /work#id links near the story, not above its top padding */
+.story + .story { scroll-margin-top: calc(-1 * var(--space-7)); }
