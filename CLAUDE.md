@@ -1,6 +1,6 @@
 # CLAUDE.md — matthewfriedler-portfolio
 
-Personal portfolio for Matthew Friedler (Solutions Expert at Contentsquare, SF).
+Personal portfolio for Matthew Friedler (Solutions Consultant at Contentsquare, SF).
 Clean, credible, legible, with some life to it. These decisions are settled —
 don't re-litigate them.
 
@@ -24,47 +24,68 @@ don't re-litigate them.
   not `about.html`.
 
 ## Pages
-- `index.html` — Home (hero, at-a-glance facts)
-- `about.html` — About, headshot (`assets/headshot.jpg`), project cards
-  (Russian Flashcards, BarPulse, Split the Tab). Home shows short teasers of the
-  same projects — update both when adding one.
+- `index.html` — Home (hero, three results, work story teasers, featured projects)
+- `work.html` — Five work stories, each with an `id` for `/work#id` links
+- `projects.html` — Four main projects with status and business use, plus a
+  "Fun extras" section (Split the Tab, Russian Flashcards)
+- `about.html` — Bio, headshot (`assets/headshot.jpg`), short `#projects`
+  section linking to `/projects` (keeps old `/about#projects` links working)
 - `contact.html` — Contact form
 
+Navigation: Home, Work, Projects, About, Contact.
+
+**Company names:** Contentsquare is the only company named anywhere on the site
+(text, titles, meta, alt text, comments). Never name customers, past employers,
+interviewers or software vendors; LinkedIn and GitHub appear only as link labels.
+No dollar amounts: say "seven-figure". Every project shows one status: Live,
+Runs locally, Demo on sample data or In progress.
+
+Share image: `assets/og.png` (1200×630, black, name in white serif); every page
+has Open Graph tags pointing at it.
+
 Header and footer are **copied by hand** into each page (no JS includes, to
-avoid a flash of missing nav). When you change one, change all three. Only
+avoid a flash of missing nav). When you change one, change all five. Only
 `aria-current="page"` differs between pages.
 
 ## Design tokens (all in `:root` in styles.css)
 Type pairing: **Source Serif 4** (headings, 600) + **Source Sans 3** (body/UI).
 
-Palette: **dark forest green** brand with a **mint** highlight. Dark bands
-(header, hero, CTA, footer) alternate with a cool green-grey page.
+Palette: **black, white and grays**, with a short list of forest green accents
+(plus red and green for form messages). Dark bands (header, hero, CTA, footer)
+alternate with a light gray page.
 
 | Token | Value | Use | Contrast |
 |---|---|---|---|
-| `--forest-900` | `#0e2a1f` | header, hero bands, CTA, footer | white 15.3:1 |
-| `--forest` | `#1a4d3a` | links, primary buttons, borders | 9.7:1 on white |
-| `--forest-strong` | `#123a2b` | hover / pressed | |
-| `--mint` | `#9be0bd` | highlight on dark; buttons on dark | 10:1 on forest-900 |
-| `--mint-tint` | `#e5f2eb` | tags, icon tiles | forest-strong 10.9:1 |
-| `--bg` | `#f4f7f5` | page (cool green-grey — NOT cream) | ink 15.4:1 |
-| `--ink` | `#13211b` | body text | |
-| `--muted` | `#4a5b53` | secondary text | 6.7:1 on bg |
-| `--on-dark-muted` | `#b9cfc4` | secondary text on dark | 9.3:1 |
-| `--line` | `#d3ddd7` | dividers | |
-| `--field-border` | `#77887f` | input borders | 3.7:1 (UI needs 3:1) |
-| `--error` / `--success` | `#b42318` / `#1e7a4c` | form states only | |
+| `--black` | `#0a0a0a` | header, hero, banner, footer | white text 19.8:1 |
+| `--gray-950` | `#171717` | links, main buttons, borders | |
+| `--ink` | `#111111` | body text | 17.6:1 on `--bg` |
+| `--gray-800` | `#3d3d3d` | hover and pressed | |
+| `--muted` | `#525252` | secondary text | 7.3:1 on `--bg` |
+| `--field-border` | `#7a7a7a` | form field borders | 4.3:1 on white |
+| `--on-dark-muted` | `#b8b8b8` | secondary text on black | 10:1 on black |
+| `--line` | `#d9d9d9` | thin dividers | decoration only |
+| `--gray-100` | `#ededed` | tags, icon tiles | |
+| `--bg` | `#f7f7f7` | page background | |
+| `--green` | `#1a4d3a` | accents on light areas | 9:1 on `--bg` |
+| `--green-bright` | `#24694f` | accents on black | white text 6.5:1, 3:1 against black |
+| `--white` | `#ffffff` | cards, buttons on black | |
+| `--error` / `--success` | `#b42318` / `#1e7a4c` | form messages only | |
 
-Hero glows use `#245f47`; even at full strength text on it is ≥ 4.5:1.
-Focus ring is forest on light, mint inside `.on-dark` (via `--focus`).
-Avoided: cream + terracotta, near-black + acid green.
+**Green is only for:** the headline box around "actually" (used once, nowhere
+else), small lines above headings, the current page in the nav, the top edge of
+cards, icons, arrow links, the headshot frame, large result numbers and the
+"Live" label. Never a whole section or a main button. No mint anywhere, no
+glows, no gradients except the faint hero dot texture.
+Focus ring is black on light areas and white inside `.on-dark` (via `--focus`).
+Links in body text are always underlined; status labels differ by fill and
+border and always include their words (colour is never the only signal).
+Corners are nearly square (`--radius` 4px); buttons stay rounded.
 
 Type scale: `--text-sm` … `--text-3xl` (fluid `clamp()`, ~1.25 ratio).
 Spacing scale (4px base): `--space-1` 4 · `-2` 8 · `-3` 12 · `-4` 16 · `-5` 24 ·
 `-6` 32 · `-7` 48 · `-8` 64 · `-9` 96. **Use only these** for margin/padding/gap.
 
 Motion (all disabled under `prefers-reduced-motion`): hero text entrance,
-drifting hero glows, mint underline that draws under the highlighted word,
 scroll reveal (`.reveal`, stagger with `style="--i:N"`), card lift + top-bar
 sweep on hover/focus, nav underline slide, button arrow nudge.
 
