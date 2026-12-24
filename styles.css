@@ -952,3 +952,19 @@ main { flex: 1; }
 .story:last-child { padding-bottom: 0; }
 /* Land /work#id links near the story, not above its top padding */
 .story + .story { scroll-margin-top: calc(-1 * var(--space-7)); }
+
+/* ---------- Projects page ---------- */
+.project--large { grid-column: 1 / -1; }
+.project__facts { display: grid; gap: var(--space-4); }
+.project__facts dt {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.project__facts dd { margin: var(--space-1) 0 0; }
+@media (min-width: 48em) {
+  .project--large .project__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-7); }
+}
+.project__note { color: var(--muted); font-style: italic; }
