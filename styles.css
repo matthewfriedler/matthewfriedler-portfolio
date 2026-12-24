@@ -964,7 +964,12 @@ main { flex: 1; }
 .story + .story { scroll-margin-top: calc(-1 * var(--space-7)); }
 
 /* ---------- Projects page ---------- */
-.project--large { grid-column: 1 / -1; }
+/* Even two-column grid (main projects, fun extras); one column on phones */
+@media (min-width: 48em) {
+  .projects--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Tags sit at the bottom when they end a card, so cards side by side line up */
+.project > .tags:last-child { margin-top: auto; }
 .project__facts { display: grid; gap: var(--space-4); }
 .project__facts dt {
   font-size: var(--text-sm);
@@ -974,9 +979,6 @@ main { flex: 1; }
   color: var(--muted);
 }
 .project__facts dd { margin: var(--space-1) 0 0; }
-@media (min-width: 48em) {
-  .project--large .project__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-7); }
-}
 .project__note { color: var(--muted); font-style: italic; }
 
 /* ---------- Home results (.facts with a large number) ---------- */

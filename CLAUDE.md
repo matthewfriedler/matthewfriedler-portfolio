@@ -28,8 +28,9 @@ don't re-litigate them.
 - `work.html` — Five work stories, each with an `id` for `/work#id` links
 - `projects.html` — Four main projects with status and business use, plus a
   "Fun extras" section (Split the Tab, Russian Flashcards)
-- `about.html` — Bio, headshot (`assets/headshot.jpg`), short `#projects`
-  section linking to `/projects` (keeps old `/about#projects` links working)
+- `about.html` — Bio, headshot (`assets/headshot.jpg`); the bio ends with a
+  short "Things I build" part (`id="projects"`) linking to `/projects` (keeps
+  old `/about#projects` links working)
 - `contact.html` — Contact form
 
 Navigation: Home, Work, Projects, About, Contact.
