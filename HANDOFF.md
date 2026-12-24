@@ -4,27 +4,34 @@ Updated 2026-12-23
 
 ## Where things stand
 
-The black-and-white redesign and the new content are merged into `main` and pushed to production.
-The BarPulse repo is deleted.
+The redesigned site is live at https://matthewfriedler-portfolio.vercel.app. It is black, white
+and grey with a few forest green accents, and shows Matthew as a Solutions Consultant at
+Contentsquare. It has five pages: Home, Work (five stories from his job, with no customer names
+and no dollar amounts), Projects (four main projects with their business uses, plus a "Fun
+extras" section), About and Contact. Shared links show a black preview image with his name.
+BarPulse is gone from the site, and its GitHub repo is deleted.
 
-The site now has five pages: Home, Work (five stories), Projects (four main projects plus a "Fun
-extras" section), About and Contact. The palette is black, white and grays with a short list of
-forest green accents (see CLAUDE.md). Every page has Open Graph tags and `assets/og.png` as the
-share image.
+## This session (two Claude sessions worked in this folder at once)
 
-## Checks run (all on the local dev server)
+- Session A (content): `42101d5` changed the title to Solutions Consultant and fixed the wrong
+  project claims. `91afc59` added the first Work page and the 5-link navigation (since rebuilt).
+- Session B (redesign): `8394234` black-and-white palette, `dd055db` Work page rebuilt,
+  `df7deb9` Projects page, `ff0740d` Home/About/Contact copy and share image, BarPulse dropped,
+  `8db53d4` final checks and project notes, `e566920` handoff.
+- `e74a6f0` holds only the fix for the Projects page tab and share title (it had said "About").
+  Its message talks about BarPulse because the two sessions committed at the same moment.
+- Checks on the local dev server (session B): no sideways scroll at 320/375/768/1280 on all
+  five pages; axe-core 0 violations at 1280 and 375; focus ring on every Tab stop; works with
+  JS off; touch targets ≥ 44px; Contentsquare is the only company named; every number matches
+  the plan.
+- Checked live (session A, after the push): all five pages return 200, the theme is black, the
+  title says Solutions Consultant, /projects is titled "Projects", and the share image returns
+  200. **Not checked:** a real LinkedIn share preview.
+- Node 24 is installed now; `node dev-server.js` works.
 
-- No sideways scroll at 320, 375, 768 and 1280px on all five pages.
-- axe-core (WCAG 2.2 AA + best practice): 0 violations on all five pages at 1280 and 375px.
-- Every Tab stop shows a focus ring (black on light areas, white on dark).
-- With JavaScript off, no content is hidden.
-- Nav fits one row at 320px; the headline box does not cover the line above at 320px.
-- Touch targets: nav, footer, arrow links and the skip link are at least 44px tall.
-- Proper-noun list: Contentsquare is the only company; LinkedIn and GitHub appear only as link
-  labels. No dollar amounts. Every number on the site matches the plan.
+## Not yet live
 
-## Next
+The two session-end notes commits (handoff and punchlist) are local only. Nothing else: the
+site itself is pushed and live.
 
-1. Check a LinkedIn post preview of the site shows the black share image (the image URL is
-   `https://matthewfriedler-portfolio.vercel.app/assets/og.png`, so this only works once live).
-2. Check the live pages return 200 and render.
+Paste a link to https://matthewfriedler-portfolio.vercel.app into a LinkedIn post draft and check the preview shows the black share image, then delete the draft.
