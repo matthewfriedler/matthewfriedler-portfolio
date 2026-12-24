@@ -4,7 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About — Matthew Friedler</title>
-  <meta name="description" content="Seven things Matthew Friedler has built, each with the business problem it points to: an AI agent, a receipt splitter, a file sorter and more.">
+  <meta name="description" content="Four things Matthew Friedler has built, each with the business problem it points to: an AI agent, a file sorter, an AI answer review and a technical course. Plus a few fun extras.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Matthew Friedler">
+  <meta property="og:title" content="About — Matthew Friedler">
+  <meta property="og:description" content="Four things Matthew Friedler has built, each with the business problem it points to: an AI agent, a file sorter, an AI answer review and a technical course. Plus a few fun extras.">
+  <meta property="og:url" content="https://matthewfriedler-portfolio.vercel.app/projects">
+  <meta property="og:image" content="https://matthewfriedler-portfolio.vercel.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Matthew Friedler, Solutions Consultant at Contentsquare">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -65,26 +75,6 @@
               <li>Workflow design</li>
             </ul>
           </article>
-          <article class="project project--large reveal" style="--i:1" id="split-the-tab">
-            <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
-            <h2 class="project__name">Split the Tab</h2>
-            <p class="status status--live"><span class="visually-hidden">Status: </span>Live</p>
-            <dl class="project__facts">
-              <div><dt>What it does</dt><dd>Reads a photo of a receipt, lets you tap who had what, and splits tax, tip and fees fairly, down to the penny.</dd></div>
-              <div><dt>The business problem</dt><dd>Shared costs get split by hand in spreadsheets, and the totals don’t always add up.</dd></div>
-              <div><dt>Where it fits</dt><dd>Splitting one invoice across departments, projects or clients, for finance teams, agencies and property managers.</dd></div>
-              <div><dt>How I’d measure it</dt><dd>Minutes per invoice, and corrections needed at month end.</dd></div>
-            </dl>
-            <ul class="tags" aria-label="Built with">
-              <li>JavaScript</li>
-              <li>Tesseract.js</li>
-              <li>Language model API</li>
-            </ul>
-            <ul class="project__links">
-              <li><a class="arrow-link" href="https://matthewfriedler.github.io/split-the-tab/">Live site<span class="visually-hidden"> for Split the Tab</span> <span aria-hidden="true">↗</span></a></li>
-              <li><a class="arrow-link" href="https://github.com/matthewfriedler/split-the-tab">Code on GitHub<span class="visually-hidden"> for Split the Tab</span> <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
           <article class="project project--large reveal" style="--i:2" id="file-sorter">
             <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
             <h2 class="project__name">File Sorter</h2>
@@ -101,7 +91,7 @@
               <li>Language model API</li>
             </ul>
           </article>
-          <article class="project reveal" style="--i:0" id="ai-answer-review">
+          <article class="project project--large reveal" style="--i:0" id="ai-answer-review">
             <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></div>
             <h2 class="project__name">AI Answer Review</h2>
             <p class="status status--demo"><span class="visually-hidden">Status: </span>Demo on sample data</p>
@@ -118,45 +108,6 @@
               <li>Reporting</li>
             </ul>
           </article>
-          <article class="project reveal" style="--i:1" id="barpulse">
-            <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
-            <h2 class="project__name">BarPulse</h2>
-            <p class="status status--progress"><span class="visually-hidden">Status: </span>In progress</p>
-            <dl class="project__facts">
-              <div><dt>What it does</dt><dd>A map of bars in two San Francisco neighborhoods showing what’s open now. Crowd levels and wait times, checked by location, are the next piece.</dd></div>
-              <div><dt>The business problem</dt><dd>Places with walk-in customers rarely know, or share, how busy each location is right now.</dd></div>
-              <div><dt>Where it fits</dt><dd>Restaurant groups, gyms, clinics, event venues and stores with several locations.</dd></div>
-              <div><dt>How I’d measure it</dt><dd>How fresh the reports are, and whether visits shift to quieter times.</dd></div>
-            </dl>
-            <ul class="tags" aria-label="Built with">
-              <li>JavaScript</li>
-              <li>Leaflet</li>
-              <li>PostgreSQL</li>
-            </ul>
-            <ul class="project__links">
-              <li><a class="arrow-link" href="https://github.com/matthewfriedler/barpulse">Code on GitHub<span class="visually-hidden"> for BarPulse</span> <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
-          <article class="project reveal" style="--i:2" id="russian-flashcards">
-            <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></div>
-            <h2 class="project__name">Russian Flashcards</h2>
-            <p class="status status--live"><span class="visually-hidden">Status: </span>Live</p>
-            <dl class="project__facts">
-              <div><dt>What it does</dt><dd>277 phrases with audio at two speeds and topic filters, in a single file that needs no install.</dd></div>
-              <div><dt>The business problem</dt><dd>New hires get a stack of documents and forget most of it.</dd></div>
-              <div><dt>Where it fits</dt><dd>Onboarding decks for product terms, common objections or safety steps. This is close to my day job, where I train customer teams.</dd></div>
-              <div><dt>How I’d measure it</dt><dd>Time until a new hire is ready for their first customer call.</dd></div>
-            </dl>
-            <ul class="tags" aria-label="Built with">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <ul class="project__links">
-              <li><a class="arrow-link" href="https://matthewfriedler.github.io/russian-flashcards/">Live site<span class="visually-hidden"> for Russian Flashcards</span> <span aria-hidden="true">↗</span></a></li>
-              <li><a class="arrow-link" href="https://github.com/matthewfriedler/russian-flashcards">Code on GitHub<span class="visually-hidden"> for Russian Flashcards</span> <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
           <article class="project reveal" style="--i:0" id="seven-day-technical-course">
             <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg></div>
             <h2 class="project__name">Seven-Day Technical Course</h2>
@@ -171,6 +122,48 @@
               <li>TypeScript</li>
               <li>React</li>
               <li>Course design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="extras-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Just for fun</p>
+          <h2 id="extras-heading">Fun extras</h2>
+          <p>Small things I built for fun. They aren’t the main projects above.</p>
+        </div>
+        <div class="projects">
+          <article class="project reveal" style="--i:1" id="split-the-tab">
+            <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+            <h3 class="project__name">Split the Tab</h3>
+            <p class="status status--live"><span class="visually-hidden">Status: </span>Live</p>
+            <p class="project__summary">Reads a photo of a receipt, lets you tap who had what, and splits tax, tip and fees fairly, down to the penny.</p>
+            <ul class="tags" aria-label="Built with">
+              <li>JavaScript</li>
+              <li>Tesseract.js</li>
+              <li>Language model API</li>
+            </ul>
+            <ul class="project__links">
+              <li><a class="arrow-link" href="https://matthewfriedler.github.io/split-the-tab/">Live site<span class="visually-hidden"> for Split the Tab</span> <span aria-hidden="true">↗</span></a></li>
+              <li><a class="arrow-link" href="https://github.com/matthewfriedler/split-the-tab">Code on GitHub<span class="visually-hidden"> for Split the Tab</span> <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="project reveal" style="--i:2" id="russian-flashcards">
+            <div class="project__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></div>
+            <h3 class="project__name">Russian Flashcards</h3>
+            <p class="status status--live"><span class="visually-hidden">Status: </span>Live</p>
+            <p class="project__summary">277 phrases with audio at two speeds and topic filters, in a single file that needs no install.</p>
+            <ul class="tags" aria-label="Built with">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <ul class="project__links">
+              <li><a class="arrow-link" href="https://matthewfriedler.github.io/russian-flashcards/">Live site<span class="visually-hidden"> for Russian Flashcards</span> <span aria-hidden="true">↗</span></a></li>
+              <li><a class="arrow-link" href="https://github.com/matthewfriedler/russian-flashcards">Code on GitHub<span class="visually-hidden"> for Russian Flashcards</span> <span aria-hidden="true">↗</span></a></li>
             </ul>
           </article>
         </div>

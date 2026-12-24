@@ -968,3 +968,26 @@ main { flex: 1; }
   .project--large .project__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-7); }
 }
 .project__note { color: var(--muted); font-style: italic; }
+
+/* ---------- Home results (.facts with a large number) ---------- */
+.facts--results dt {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.15;
+  color: var(--green);
+}
+.facts--results dd {
+  margin-top: var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* About: sub-headings and lists inside the bio */
+.about__text h2 { font-size: var(--text-xl); margin-top: var(--space-5); }
+.about__text ul, .about__text ol { padding-left: var(--space-5); display: grid; gap: var(--space-3); }
