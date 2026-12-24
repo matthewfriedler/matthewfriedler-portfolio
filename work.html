@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work · Matthew Friedler</title>
+  <meta name="description" content="Five stories from Matthew Friedler’s work as a Solutions Consultant at Contentsquare: proofs of concept, demos, trainings and an AI agent.">
+  <meta name="theme-color" content="#0e2a1f">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/site.js" defer></script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared header: keep identical across all pages
+       (only aria-current moves). -->
+  <header class="site-header on-dark">
+    <div class="container site-header__inner">
+      <a class="site-name" href="/"><span class="site-name__mark" aria-hidden="true">MF</span>Matthew Friedler</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/work" aria-current="page">Work</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero on-dark">
+      <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow enter" style="--i:0">Work</p>
+        <h1 class="enter" style="--i:1">Work stories</h1>
+        <p class="lede enter" style="--i:2">A few stories from my work. Customer names are left out on purpose.</p>
+        <nav class="jump enter" style="--i:3" aria-label="Stories on this page">
+          <ol>
+            <li><a href="#adoption">Getting 50 people using a new tool in 30 days</a></li>
+            <li><a href="#win-back">Winning back a customer who had stopped using the platform</a></li>
+            <li><a href="#expansion">Keeping an account that planned to switch</a></li>
+            <li><a href="#ai-agent">An AI agent that gives my team its time back</a></li>
+            <li><a href="#value-cases">Turning behavior data into a business case</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Stories">
+      <div class="container stories">
+
+        <!-- STORY TEMPLATE: copy one <article>, give it a new id (used for
+             /work#id links) and a matching aria-labelledby / h2 id. -->
+        <article class="story" id="adoption" aria-labelledby="adoption-title">
+          <div class="story__head reveal">
+            <p class="eyebrow">Story 1</p>
+            <h2 id="adoption-title">Getting 50 people using a new tool in 30 days</h2>
+            <p class="story__result">
+              <span class="story__figure">50 users in 30 days</span>
+              <span class="story__figure-label">on the platform during a proof of concept that helped close a $1M deal</span>
+            </p>
+          </div>
+          <dl class="story__parts reveal" style="--i:1">
+            <div>
+              <dt>The situation</dt>
+              <dd>A large company was testing our platform before buying. The team was big and new to working with data, so the real risk was that nobody would use it.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>I ran the training for the proof of concept, with the goal of getting the whole team using the platform early.</dd>
+            </div>
+            <div>
+              <dt>What happened</dt>
+              <dd>50 users were on the platform within 30 days, and it helped close a $1M deal.</dd>
+            </div>
+            <div class="story__lesson">
+              <dt>What I took from it</dt>
+              <dd>A proof of concept has to prove that people will use the tool, as well as that it works.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="story" id="win-back" aria-labelledby="win-back-title">
+          <div class="story__head reveal">
+            <p class="eyebrow">Story 2</p>
+            <h2 id="win-back-title">Winning back a customer who had stopped using the platform</h2>
+            <p class="story__result">
+              <span class="story__figure">They renewed</span>
+              <span class="story__figure-label">a $1.5M customer, won back after an onsite demo</span>
+            </p>
+          </div>
+          <dl class="story__parts reveal" style="--i:1">
+            <div>
+              <dt>The situation</dt>
+              <dd>A $1.5M customer had stopped using the platform after two years. Their team and contract had both grown, but the newer people had barely seen the product.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>I went onsite and showed their marketing team the new AI features, with a focus on finding insights and turning them into A/B test ideas.</dd>
+            </div>
+            <div>
+              <dt>What happened</dt>
+              <dd>They renewed.</dd>
+            </div>
+            <div class="story__lesson">
+              <dt>What I took from it</dt>
+              <dd>When usage drops, look at who joined since the first training.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="story" id="expansion" aria-labelledby="expansion-title">
+          <div class="story__head reveal">
+            <p class="eyebrow">Story 3</p>
+            <h2 id="expansion-title">Keeping an account that planned to switch</h2>
+            <p class="story__result">
+              <span class="story__figure">Stayed, then expanded</span>
+              <span class="story__figure-label">replacing their other analytics tools with ours</span>
+            </p>
+          </div>
+          <dl class="story__parts reveal" style="--i:1">
+            <div>
+              <dt>The situation</dt>
+              <dd>A new decision maker joined a customer and wanted to replace us with a tool they had used before.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>I showed what the full product could do for their team, beyond the part they were using.</dd>
+            </div>
+            <div>
+              <dt>What happened</dt>
+              <dd>They stayed, then expanded by replacing their other analytics tools with ours.</dd>
+            </div>
+            <div class="story__lesson">
+              <dt>What I took from it</dt>
+              <dd>A new decision maker deserves a fresh first conversation, even at a long-time customer.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="story" id="ai-agent" aria-labelledby="ai-agent-title">
+          <div class="story__head reveal">
+            <p class="eyebrow">Story 4</p>
+            <h2 id="ai-agent-title">An AI agent that gives my team its time back</h2>
+            <p class="story__result">
+              <span class="story__figure">8+ hours a week</span>
+              <span class="story__figure-label">saved per person on our enablement team</span>
+            </p>
+          </div>
+          <dl class="story__parts reveal" style="--i:1">
+            <div>
+              <dt>The situation</dt>
+              <dd>Our enablement team spent hours every week on scheduling and follow-up emails.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>I built an AI agent that handles the scheduling and drafts the follow-ups, using a language model, workflow automation and webhooks. It writes drafts, and a person decides what gets sent.</dd>
+            </div>
+            <div>
+              <dt>What happened</dt>
+              <dd>It saves each person on the team 8+ hours a week.</dd>
+            </div>
+            <div class="story__lesson">
+              <dt>What I took from it</dt>
+              <dd>Start with the task people repeat most, and keep a person in charge of the final step.</dd>
+            </div>
+            <div>
+              <dt>Where else this fits</dt>
+              <dd>Any team that books and follows up on a lot of meetings, such as sales, recruiting, customer success or partner training.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="story" id="value-cases" aria-labelledby="value-cases-title">
+          <div class="story__head reveal">
+            <p class="eyebrow">Story 5</p>
+            <h2 id="value-cases-title">Turning behavior data into a business case</h2>
+            <p class="story__result">
+              <span class="story__figure">$500K</span>
+              <span class="story__figure-label">in customer value cases</span>
+            </p>
+          </div>
+          <dl class="story__parts reveal" style="--i:1">
+            <div>
+              <dt>The situation</dt>
+              <dd>Teams often know a page isn’t working but can’t show what fixing it is worth.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>I used behavior data to show where design and conversion changes would pay off.</dd>
+            </div>
+            <div>
+              <dt>What happened</dt>
+              <dd>$500K in customer value cases.</dd>
+            </div>
+            <div class="story__lesson">
+              <dt>What I took from it</dt>
+              <dd>“People get stuck here” gets attention. “Here’s what it costs you” gets a decision.</dd>
+            </div>
+          </dl>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta on-dark reveal">
+          <div>
+            <h2 id="cta-heading">Always happy to connect</h2>
+            <p>Demos, AI agents, a project you’re building: I’m up for a conversation.</p>
+          </div>
+          <a class="button" href="/contact">Get in touch <span class="button__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared footer: keep identical across all pages. -->
+  <footer class="site-footer on-dark">
+    <div class="container site-footer__inner">
+      <p>© 2026 Matthew Friedler · San Francisco</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/matthewfriedler/">LinkedIn</a></li>
+        <li><a href="https://github.com/matthewfriedler">GitHub</a></li>
+        <li><a class="break-anywhere" href="mailto:matthewfriedler@gmail.com">matthewfriedler@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

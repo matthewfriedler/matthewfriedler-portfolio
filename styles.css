@@ -100,8 +100,11 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scroll-padding-top: 5rem; /* sticky header doesn't cover anchor targets */
+  /* Sticky header doesn't cover anchor targets. Below 48em the nav wraps
+     under the name (2 rows, ~111px), so it needs more room there. */
+  scroll-padding-top: 8.5rem;
 }
+@media (min-width: 48em) { html { scroll-padding-top: 5rem; } }
 img, svg { display: block; max-width: 100%; height: auto; }
 input, button, textarea, select { font: inherit; color: inherit; }
 [hidden] { display: none !important; }
@@ -275,6 +278,10 @@ main { flex: 1; }
   gap: var(--space-1) var(--space-5);
   list-style: none;
   padding: 0;
+}
+/* Tighter gaps on very narrow screens so all five links fit one row at 320px */
+@media (max-width: 23.99em) {
+  .site-nav ul { column-gap: var(--space-3); }
 }
 .site-nav a {
   position: relative;
@@ -641,6 +648,85 @@ main { flex: 1; }
 .arrow-link:hover { text-decoration: underline; }
 .arrow-link span[aria-hidden] { transition: transform 250ms var(--ease-out); }
 .arrow-link:hover span[aria-hidden] { transform: translate(3px, -3px); }
+
+/* ---------- Work stories ---------- */
+/* Jump list in the Work hero */
+.jump ol {
+  display: grid;
+  margin-top: var(--space-6);
+  padding-left: var(--space-5);
+}
+.jump li::marker { color: var(--mint); font-weight: 600; }
+.jump a {
+  display: inline-block;
+  padding-block: var(--space-2); /* ≥ 44px tall with the line height */
+  color: var(--on-dark);
+  text-decoration-color: var(--mint);
+}
+.jump a:hover { color: var(--mint); }
+
+.story {
+  display: grid;
+  gap: var(--space-6);
+  padding-block: var(--space-8);
+  border-top: 1px solid var(--line);
+}
+.story:first-child { padding-top: 0; border-top: 0; }
+/* Land /work#id links near the story label, not above its top padding */
+.story + .story { scroll-margin-top: calc(-1 * var(--space-7)); }
+.story:last-child { padding-bottom: 0; }
+@media (min-width: 64em) {
+  .story {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--space-8);
+    align-items: start;
+  }
+}
+.story__head { display: grid; gap: var(--space-3); }
+.story__head h2 { font-size: var(--text-xl); }
+
+/* The result, in large type */
+.story__result {
+  margin-top: var(--space-3);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--forest);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+.story__figure {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--forest);
+}
+.story__figure-label {
+  display: block;
+  margin-top: var(--space-2);
+  color: var(--muted);
+}
+
+.story__parts { display: grid; gap: var(--space-5); }
+.story__parts dt {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+.story__parts dd { margin: var(--space-1) 0 0; max-width: var(--measure); }
+.story__lesson {
+  padding-left: var(--space-4);
+  border-left: 3px solid var(--forest);
+}
+.story__lesson dd {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  line-height: 1.45;
+}
 
 /* ---------- Call to action band ---------- */
 .cta {
