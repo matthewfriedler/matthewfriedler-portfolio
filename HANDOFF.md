@@ -4,10 +4,8 @@ Updated 2026-12-23
 
 ## Where things stand
 
-The black-and-white redesign and the new content are finished on the `redesign` branch. They are
-**not pushed and not live**. `main` (and the live site) still has the old green design and three
-pages. Matthew pushes from VS Code; a push to `main` goes live, so push `redesign` first and check
-the Vercel preview link.
+The black-and-white redesign and the new content are merged into `main` and pushed to production.
+The BarPulse repo is deleted.
 
 The site now has five pages: Home, Work (five stories), Projects (four main projects plus a "Fun
 extras" section), About and Contact. The palette is black, white and grays with a short list of
@@ -27,8 +25,6 @@ share image.
 
 ## Next
 
-1. Push `redesign` from VS Code, open the Vercel preview, look at all five pages.
-2. Check a LinkedIn post preview of the site shows the black share image (the image URL is
+1. Check a LinkedIn post preview of the site shows the black share image (the image URL is
    `https://matthewfriedler-portfolio.vercel.app/assets/og.png`, so this only works once live).
-3. Merge `redesign` into `main` to go live, then check the live pages return 200 and render.
-4. Delete the BarPulse GitHub repo (see PUNCHLIST).
+2. Check the live pages return 200 and render.
